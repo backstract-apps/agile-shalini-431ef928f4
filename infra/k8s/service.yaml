@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: agile-shalini-431ef928f4-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: agile-shalini-431ef928f4
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
